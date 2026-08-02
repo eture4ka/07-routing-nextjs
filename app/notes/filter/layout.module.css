@@ -1,0 +1,15 @@
+.container {
+  display: flex;
+  gap: 24px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px 16px;
+}
+
+.sidebar {
+  flex: 0 0 200px;
+}
+
+.notesWrapper {
+  flex: 1;
+}

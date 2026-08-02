@@ -1,0 +1,24 @@
+.menuList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.menuItem {
+  margin: 0;
+}
+
+.menuLink {
+  display: block;
+  padding: 8px 12px;
+  border-radius: 6px;
+  color: #0a66c2;
+  text-decoration: none;
+}
+
+.menuLink:hover {
+  background-color: #eef;
+}
